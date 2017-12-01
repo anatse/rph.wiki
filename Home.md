@@ -1,1 +1,1 @@
-Welcome to the rph wiki!
+[[Работа с программой]]
